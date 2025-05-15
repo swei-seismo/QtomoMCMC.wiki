@@ -1,5 +1,3 @@
-To run the code, modify the `file_name = "TongaLau_Spherical.yml"` line in each of the following code.
-
 To run the inversion, make sure you modify the following line in each of the scripts:
 
 ```julia
